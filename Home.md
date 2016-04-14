@@ -11,3 +11,7 @@ Warner
 Informer
 
 18 - 19  ConfigManager
+
+CommandError
+
+20       DeleteCommand
