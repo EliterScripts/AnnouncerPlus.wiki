@@ -6,6 +6,7 @@ Warner
 4        MainPluginFile
 5  - 15  ConfigManager
 16 - 17  ListCommand
+20       ConfigManager
 
 Informer
 
