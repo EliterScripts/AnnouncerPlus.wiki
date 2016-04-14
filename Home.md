@@ -15,3 +15,4 @@ Informer
 CommandError
 
 21 - 24  RemoveCommand 
+25       ListCommand
