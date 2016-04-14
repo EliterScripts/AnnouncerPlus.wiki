@@ -14,5 +14,4 @@ Informer
 
 CommandError
 
-25       AddCommand
 21 - 24  RemoveCommand 
