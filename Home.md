@@ -8,7 +8,6 @@ Warner
 16 - 17  ListCommand
 20       ConfigManager
 27 - 33  ConfigManager
-34       ConfigSorter
 37       ConfigManager
 
 Debugger
