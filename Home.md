@@ -9,11 +9,11 @@ Warner
 20       ConfigManager
 27 - 33  ConfigManager
 34       ConfigSorter
-37       ConfigSorter
+37       ConfigManager
 
 Debugger
-35 - 36  ConfigSorter
-39       ConfigSorter
+35 - 36  ConfigManager
+38 - 39  ConfigManager
 
 Informer
 
