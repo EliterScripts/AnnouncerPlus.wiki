@@ -17,7 +17,8 @@ Debugger
 
 Informer
 
-18 - 19  ConfigManager
+18       ParseMessages
+19       ConfigManager
 
 CommandError
 
