@@ -6,7 +6,7 @@ Warner
 4        MainPluginFile
 5  - 15  ConfigManager
 16 - 17  ListCommand
-20       ConfigManager
+20       ParseMessages
 27 - 33  ConfigManager
 37 - 38  ConfigManager
 45       ConfigManager[2]
