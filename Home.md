@@ -9,6 +9,7 @@ Warner
 20       ConfigManager
 27 - 33  ConfigManager
 37 - 38  ConfigManager
+45       ConfigManager
 
 Debugger
 35 - 36  ConfigManager
